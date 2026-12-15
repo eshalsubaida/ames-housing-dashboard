@@ -1,0 +1,646 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": "b9dcb2b3bd9c1ffdaddb9cce8ee46b1e"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "f97fdb98811b2dc2ead994d718304c4f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "7f9b20dd8cd28960a2799d6ac6a4d04a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "405aa799762ad378fab8d4ad45109d0a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "7b4fdf41fef8ddd3041d3b326cab64c1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "5afd081399d675ccc5c8e6489453338f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "43710bdca58812efbc102acb94d73e83",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "fe3b12978a69f681af1bc5e50b351ca2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "9f7819bbc85adfd15a62778d3a51f435",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "25f1c7b1d45ee17855306561b92bb9b7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "ad73da46d437f8c5a43862f4a15e7255",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "5f2676dcc3ba6d46f4ea0040d6841d49",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "31732859bb8358aa266941fac965147a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "C:\\Users\\Eshal Subaida\\AppData\\Local\\Temp\\marimo_12024\\__marimo__cell_emfo_.py:23: UserWarning: The design matrix is poorly conditioned (condition number=3.94e+17). VIF calculations may be numerically unstable.\n  variance_inflation_factor(vif_data.values, i)\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\nC:\\Users\\Eshal Subaida\\AppData\\Local\\uv\\cache\\environments-v2\\ames-housing-dashboard-b60d1b72ea164aec\\Lib\\site-packages\\statsmodels\\stats\\outliers_influence.py:235: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.\n  r_sq = OLS(x_i, x_noti).fit().rsquared\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "Hstk",
+      "code_hash": "d7fc9c0c5a59d78a922f13812b4659db",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "828c094b4f6c490454c8199a1d55e1c5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": "7e72e9c473ac687371fbb196ccaa5bc1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": "8e3c8bb56af6a0a95355b6a95713954a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ROlb",
+      "code_hash": "1ba5763fddd463921141e0c3ee8c0bae",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "qnkX",
+      "code_hash": "9ad486ec17db16ab14904eb1fef468cc",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TqIu",
+      "code_hash": "ea2f8d3e0ab44cedc34e121a47ec746e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Vxnm",
+      "code_hash": "180ec51994d42f09eef25f752c23d814",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "DnEU",
+      "code_hash": "f8fc858a0685582cb1bd639eb088b316",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ulZA",
+      "code_hash": "3a6710ba8103f5b6e7aa21aa87f6b3b0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ecfG",
+      "code_hash": "42346fd511ebbf7688cc54787738ed22",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Pvdt",
+      "code_hash": "de2fb4af91bc16547ebad98255d8dacf",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZBYS",
+      "code_hash": "10f9672fe5ec7d34f53868ea27551df7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "aLJB",
+      "code_hash": "6172d1b5537348fc21942a65d55d7464",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nHfw",
+      "code_hash": "dc0c951a9558ce1b94c007cc08f7a841",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "xXTn",
+      "code_hash": "469326ae3db078175b827c6b4884f616",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "AjVT",
+      "code_hash": "7ee75d9e8e9f99881368468eba15f219",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "pHFh",
+      "code_hash": "fbdf2cdaed97421afd364ce829abdefa",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "NCOB",
+      "code_hash": "c3b57d665db36a41cac13a1845e72a6e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "aqbW",
+      "code_hash": "52f43d5bc83f4aefd4f47778f163af73",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TRpd",
+      "code_hash": "f8c5a34653885a0d29aa731e32e85f06",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TXez",
+      "code_hash": "4caefc09f3f39767bca9e3681fabd6f5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "dNNg",
+      "code_hash": "cc5995081d32194ba50eba7ffbd44474",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "yCnT",
+      "code_hash": "ad096f65e86f44ef159476addc1ea878",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "wlCL",
+      "code_hash": "089170a3079e945b8ccf309b84a0308d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "kqZH",
+      "code_hash": "9085d647c82fb4a5e18f157fd512210a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "wAgl",
+      "code_hash": "5287e9cc3e0ebb5e53b0ad54e8570ac1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "rEll",
+      "code_hash": "9e7ec5a32e52c5a6541e6ced7755aa1a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "dGlV",
+      "code_hash": "5bfc2bef2fe3e893fd5cab9781502046",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SdmI",
+      "code_hash": "31e6e3732f9071b1712c32b5d3318a95",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lgWD",
+      "code_hash": "684d3fd0f29ee94c9984ed979d5dbd7a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "yOPj",
+      "code_hash": "52ad228a28885f88e34b75983cf0257e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "fwwy",
+      "code_hash": "a731f8691638f70e6bd7a95f1aebc6cb",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "LJZf",
+      "code_hash": "828d97461875cc1e8ca630aa9a7b96f7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "urSm",
+      "code_hash": "4e9aed77ddad6b5b815f1a432459e156",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "jxvo",
+      "code_hash": "9b8e16c9deb17d11055e5b1b3d472d1f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "mWxS",
+      "code_hash": "97bfc43a0844c8287d769d959d93624d",
+      "outputs": [],
+      "console": []
+    }
+  ]
+}
